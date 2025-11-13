@@ -1,0 +1,38 @@
+# Icon Setup
+
+This plugin needs an icon file named `icon.png` in the same directory.
+
+## Option 1: Use the Steam Logo
+
+1. Download a Steam icon from:
+   - https://icons8.com/icon/zNKPPT0XVGOX/steam (free with attribution)
+   - https://www.steamgriddb.com/ (various Steam icons)
+   - Or extract it from your Steam installation
+
+2. Rename it to `icon.png` and place it in this directory
+
+## Option 2: Create Your Own
+
+Create a simple 256x256 PNG image with:
+- Steam logo
+- Or "SBP" text
+- Or any image that represents Steam to you
+
+## Temporary Solution
+
+Flow Launcher will use a default icon if `icon.png` is missing, so the plugin will work even without a custom icon. But it's highly recommended to add one for better visual recognition!
+
+## Quick Download (PowerShell)
+
+Run this in the plugin directory to download a Steam icon:
+
+```powershell
+Invoke-WebRequest -Uri "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Steam_icon_logo.svg/512px-Steam_icon_logo.svg.png" -OutFile "icon.png"
+```
+
+Or for a simpler approach, copy the Steam.exe icon:
+```powershell
+# Find Steam installation
+$steamPath = (Get-ItemProperty -Path "HKLM:\SOFTWARE\Wow6432Node\Valve\Steam" -Name "InstallPath").InstallPath
+# You can use a tool to extract the icon from $steamPath\steam.exe
+```

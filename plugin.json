@@ -1,0 +1,12 @@
+{
+  "ID": "E5B9C8D7A4F3E2B1C9D8E7F6A5B4C3D2",
+  "ActionKeyword": "sbp",
+  "Name": "sbp-tool (Steam Browser Protocol)",
+  "Description": "Unofficial tool for quick access to Steam protocol commands - status changes, big picture, friends, and more. Not affiliated with Valve.",
+  "Author": "Bryan",
+  "Version": "1.0.0",
+  "Language": "python",
+  "Website": "https://github.com/yourusername/flow-steam-protocol",
+  "IcoPath": "icon.png",
+  "ExecuteFileName": "main.py"
+}
